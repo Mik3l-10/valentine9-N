@@ -1,0 +1,178 @@
+/* ===== عام ===== */
+* {
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  margin: 0;
+  text-align: center;
+}
+
+/* ===== الصفحة الأولى ===== */
+.main-bg {
+  background: linear-gradient(#ff5fa2, #ff9acb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.question-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 25px;
+  width: 300px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+#yesBtn {
+  padding: 15px 35px;
+  font-size: 22px;
+  background: #ff2d55;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+#yesBtn:hover {
+  transform: scale(1.4);
+}
+
+#noBtn {
+  margin-left: 20px;
+  padding: 15px 35px;
+  font-size: 18px;
+  background: #ccc;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* ===== القلوب ===== */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  width: 20px;
+  height: 20px;
+  background: red;
+  transform: rotate(45deg);
+  animation: floatUp linear forwards;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  left: -10px;
+  top: 0;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-100vh) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+/* ===== صفحة الهدايا ===== */
+.gifts-bg {
+  background: linear-gradient(#ff4f9a, #ffb6d9);
+  min-height: 100vh;
+}
+
+.gifts-title {
+  padding: 30px;
+  color: white;
+}
+
+.gifts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.gift-box {
+  background: #7b2cff;
+  color: white;
+  padding: 40px;
+  border-radius: 30px;
+  font-size: 22px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.gift-box:hover {
+  transform: scale(1.1);
+}
+
+/* ===== صفحة الرسائل ===== */
+.gift-bg {
+  background: radial-gradient(circle, #ff4f9a, #ff9acb);
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+/* ورد مرسوم */
+.rose {
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  background:
+    radial-gradient(circle at 30% 30%, #ff2d55 40%, transparent 41%),
+    radial-gradient(circle at 70% 30%, #ff2d55 40%, transparent 41%),
+    radial-gradient(circle at 50% 60%, #c70039 45%, transparent 46%);
+  border-radius: 50%;
+}
+
+/* الورقة */
+.paper {
+  background: #f3e2b3;
+  width: 80%;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  font-size: 20px;
+  line-height: 1.9;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  position: relative;
+}
+
+/* بقع القهوة */
+.coffee::before,
+.coffee::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: rgba(120,70,30,0.25);
+  border-radius: 50%;
+}
+
+.coffee::before {
+  top: 20px;
+  left: 30px;
+}
+
+.coffee::after {
+  bottom: 40px;
+  right: 50px;
+}
